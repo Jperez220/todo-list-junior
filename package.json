@@ -1,0 +1,13 @@
+{
+  "name": "todo-list-junior",
+  "version": "1.0.0",
+  "description": "TODO List con API REST (Express) y frontend simple",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

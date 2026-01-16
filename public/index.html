@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TODO List</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Lista de tareas por hacer</h1>
+      <p>CRUD Juan Diego Perez Gonzalez</p>
+    </header>
+
+    <section class="card">
+      <h2>Nueva tarea</h2>
+
+      <form id="taskForm" class="form">
+        <div class="field">
+          <label for="title">Título</label>
+          <input id="title" name="title" type="text" placeholder="Ej: Comprar comida" required />
+        </div>
+
+        <div class="field">
+          <label for="description">Descripción</label>
+          <textarea id="description" name="description" rows="3" placeholder="Ej: Ir al súper y comprar frutas"></textarea>
+        </div>
+
+        <button class="btn primary" type="submit">Agregar</button>
+        <span id="formMsg" class="msg"></span>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="listHeader">
+        <h2>Tareas</h2>
+        <button id="refreshBtn" class="btn">Refrescar</button>
+      </div>
+
+      <div class="filters">
+        <label class="pill">
+          <input type="checkbox" id="hideCompleted" />
+          Ocultar completadas
+        </label>
+      </div>
+
+      <ul id="taskList" class="taskList"></ul>
+      <p id="emptyState" class="empty">No hay tareas aún. Agrega una arriba</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
